@@ -16,7 +16,8 @@ The nine Dance Off songs (Dirty Bean, Stomp Goblin, Warehouse Stampede, Full
 Send, Baile de Bean, Jumping Bean, Basement Bean, Third Eye Bean, Bean and Bass),
 and Babushka Bounce, Squat Goals, Bean Me Up, Cold Beans, Left on Bean, Night
 Night Bean, Full Metal Bean and Unwell Bean,
-are Dingle's own music. All other music is by **Kevin MacLeod**
+are Dingle's own music. The eight from Babushka Bounce to Unwell Bean are made
+in code, with no vocals and no samples. All other music is by **Kevin MacLeod**
 ([incompetech.com](https://incompetech.com)), licensed under
 [Creative Commons: By Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
 
